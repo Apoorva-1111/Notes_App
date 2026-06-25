@@ -1,0 +1,244 @@
+:root {
+  --bg: #f5f7fb;
+  --card: #ffffff;
+  --primary: #4f46e5;
+  --text: #1f2937;
+  --muted: #6b7280;
+  --border: #d1d5db;
+  --shadow: 0 12px 24px rgba(15, 23, 42, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: radial-gradient(circle at top left, rgba(79, 70, 229, 0.12), transparent 36%),
+    radial-gradient(circle at bottom right, rgba(34, 197, 94, 0.16), transparent 32%),
+    linear-gradient(135deg, #eef2ff 0%, #f8fafc 100%);
+  color: var(--text);
+}
+
+.page {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 32px 20px 60px;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: clamp(2rem, 3vw, 2.75rem);
+  letter-spacing: -0.03em;
+}
+
+header p {
+  margin: 12px auto 0;
+  max-width: 680px;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  box-shadow: var(--shadow);
+  padding: 26px;
+  margin-bottom: 28px;
+}
+
+form {
+  display: grid;
+  gap: 18px;
+}
+
+.field {
+  display: grid;
+  gap: 8px;
+}
+
+label {
+  font-weight: 600;
+  color: var(--text);
+}
+
+input,
+textarea {
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 14px 16px;
+  background: #ffffff;
+  color: var(--text);
+  font: inherit;
+}
+
+input[type="date"] {
+  max-width: 220px;
+}
+
+textarea {
+  min-height: 140px;
+  resize: vertical;
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+}
+
+button {
+  border: none;
+  border-radius: 14px;
+  padding: 14px 24px;
+  background: var(--primary);
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 150ms ease, box-shadow 150ms ease, background 150ms ease;
+}
+
+button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 20px rgba(79, 70, 229, 0.18);
+}
+
+.notes-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.notes-filter-header {
+  flex-wrap: wrap;
+  align-items: flex-start;
+}
+
+.filter-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.filter-label {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.filter-controls input[type="date"] {
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 10px 14px;
+  background: #ffffff;
+  color: var(--text);
+}
+
+button.secondary {
+  background: #94a3b8;
+}
+
+button.secondary:hover {
+  background: #64748b;
+}
+
+.notes-header h2 {
+  margin: 0;
+  font-size: 1.25rem;
+}
+
+.note-list {
+  display: grid;
+  gap: 16px;
+}
+
+.note-item {
+  background: #f8fafc;
+  border: 1px solid transparent;
+  border-radius: 22px;
+  padding: 20px;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+}
+
+.note-item-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.note-color-0 {
+  background: #eef2ff;
+  border-color: #c7d2fe;
+}
+
+.note-color-1 {
+  background: #fef3c7;
+  border-color: #fde68a;
+}
+
+.note-color-2 {
+  background: #dcfce7;
+  border-color: #86efac;
+}
+
+.note-color-3 {
+  background: #f5f3ff;
+  border-color: #d8b4fe;
+}
+
+.note-color-4 {
+  background: #ffecf0;
+  border-color: #fda4af;
+}
+
+.note-item strong {
+  display: inline-block;
+  color: var(--primary);
+}
+
+
+.note-delete {
+  background: #ef4444;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  padding: 10px 16px;
+  cursor: pointer;
+  font-weight: 700;
+  transition: transform 150ms ease, background 150ms ease;
+}
+
+.note-delete:hover {
+  transform: translateY(-1px);
+  background: #dc2626;
+}
+
+.note-item p {
+  margin: 0;
+  white-space: pre-wrap;
+  line-height: 1.7;
+  color: var(--text);
+}
+
+.note-empty {
+  padding: 28px;
+  text-align: center;
+  color: var(--muted);
+  background: #f8fafc;
+  border: 1px dashed var(--border);
+  border-radius: 18px;
+}
+
